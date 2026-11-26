@@ -35,7 +35,7 @@
 - **KetaYaso** · boutique e-commerce sous PrestaShop (projet de groupe).
   Catalogue, déclinaisons de produits (couleur, dimension, nombre de personnes) et référencement.
 
-👉 Détails, étapes et comptes rendus sur mon portfolio : **https://blemandsohan.wordpress.com/**
+👉 Détails, étapes et comptes rendus sur mon portfolio : **https://sohan-blemand.vercel.app/**
 
 ---
 
