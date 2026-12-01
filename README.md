@@ -29,7 +29,6 @@
 
 - **Nexus Digital** · site vitrine d'un bar sur le thème du jeu vidéo.
   Charte graphique, HTML5/CSS3, Bootstrap, SEO et base de données.
-  → [Voir le dépôt](https://github.com/Soriteru/Nexus-Digital-Bar---Projet-BTS-SIO)
 - **GLPI** · gestion de parc informatique et support utilisateur.
   Inventaire manuel puis automatisé, traitement des tickets, installation de l'outil.
 - **KetaYaso** · boutique e-commerce sous PrestaShop (projet de groupe).
