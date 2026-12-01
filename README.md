@@ -56,4 +56,4 @@
 ### 📫 Me contacter
 - **LinkedIn :** https://www.linkedin.com/in/blemand-sohan-976719399/
 - **E-mail :** sohanblemandpro@gmail.com
-- **Portfolio :** https://blemandsohan.wordpress.com/
+- **Portfolio :** https://sohan-blemand.vercel.app/
